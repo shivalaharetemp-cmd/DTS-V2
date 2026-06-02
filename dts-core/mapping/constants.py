@@ -1,0 +1,5 @@
+SYSTEM_MAPPING_FIELDS = [
+    "GUID",
+    "MASTERID",
+    "ALTERID",
+]

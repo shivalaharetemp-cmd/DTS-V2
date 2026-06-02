@@ -1,0 +1,2 @@
+class XMLBuilderError(Exception):
+    pass

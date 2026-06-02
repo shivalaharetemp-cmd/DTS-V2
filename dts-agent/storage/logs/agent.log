@@ -1,0 +1,6 @@
+2026-06-01 16:22:38 | INFO | dts-agent | Agent started
+2026-06-01 16:22:38 | WARNING | dts-agent | Test warning
+2026-06-01 16:22:38 | ERROR | dts-agent | Test error
+2026-06-01 17:36:53 | INFO | dts-agent | Agent started
+2026-06-01 17:36:53 | WARNING | dts-agent | Test warning
+2026-06-01 17:36:53 | ERROR | dts-agent | Test error

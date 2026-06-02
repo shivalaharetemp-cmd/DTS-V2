@@ -1,0 +1,5 @@
+XML_VERSION = "1"
+
+EXPORT_REQUEST = "Export"
+
+IMPORT_REQUEST = "Import"
